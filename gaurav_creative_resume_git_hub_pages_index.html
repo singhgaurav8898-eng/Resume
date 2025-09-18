@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gaurav Singh – Creative Talent Acquisition Resume</title>
+  <meta name="description" content="Creative, printable, and ATS-friendly web resume for Gaurav Singh – Talent Acquisition specialist." />
+  <meta property="og:title" content="Gaurav Singh – Resume" />
+  <meta property="og:description" content="Associate – Talent Acquisition | Building High‑Performance Teams at Scale" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: 246 248 252;           /* #f6f8fc */
+      --ink: 19 33 68;             /* deep slate */
+      --muted: 97 108 134;
+      --brand: 14 165 233;         /* sky-500 */
+      --brand-2: 99 102 241;       /* indigo-500 */
+      --card: 255 255 255;
+      --ring: 170 208 255;
+    }
+
+    /* Reset */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; color:rgb(var(--ink)); background:linear-gradient(135deg, rgb(237 246 255) 0%, rgb(250 250 255) 100%);
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      letter-spacing:0.1px;
+    }
+    a{color:rgb(var(--brand-2)); text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    /* Layout */
+    .wrap{display:grid; grid-template-columns: 260px 1fr; gap:28px; max-width:1100px; margin:32px auto; padding:16px;}
+    @media (max-width: 880px){.wrap{grid-template-columns:1fr}}
+
+    /* Sidebar */
+    .side{
+      position:sticky; top:16px; align-self:start; border-radius:18px; padding:18px;
+      background: radial-gradient(1000px 300px at -10% -20%, rgba(14,165,233,0.18), transparent 40%),
+                  radial-gradient(800px 260px at 120% 120%, rgba(99,102,241,0.15), transparent 40%),
+                  rgba(255,255,255,0.65);
+      backdrop-filter: blur(10px);
+      border:1px solid rgba(14,165,233,0.15);
+      box-shadow: 0 8px 24px rgba(99,102,241,0.15);
+    }
+    .brand{
+      display:flex; gap:14px; align-items:center; margin-bottom:14px;
+    }
+    .avatar{
+      width:58px; height:58px; border-radius:14px; background:linear-gradient(135deg, rgb(var(--brand)) 0%, rgb(var(--brand-2)) 100%);
+      display:grid; place-items:center; color:white; font-weight:800; font-size:22px; box-shadow:0 8px 22px rgba(14,165,233,0.45);
+    }
+    .role{margin:0; font-size:14px; color:rgb(var(--muted));}
+
+    .nav{margin-top:18px; display:flex; flex-direction:column; gap:8px}
+    .nav a{display:flex; align-items:center; gap:10px; padding:10px 12px; border-radius:10px; font-weight:600; color:rgb(var(--ink));
+      background:rgba(255,255,255,0.65); border:1px solid rgba(14,165,233,0.12)}
+    .nav a:hover{box-shadow:0 6px 16px rgba(14,165,233,0.18)}
+
+    .contact{margin-top:14px; padding-top:14px; border-top:1px dashed rgba(14,165,233,0.25); font-size:14px;}
+    .contact div{display:flex; gap:8px; align-items:center; margin:8px 0}
+
+    .buttons{display:flex; gap:10px; margin-top:12px}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 12px; border-radius:10px; font-weight:700; border:1px solid rgba(14,165,233,0.2); background:white}
+    .btn.primary{background:linear-gradient(135deg, rgb(var(--brand)) 0%, rgb(var(--brand-2)) 100%); color:white; border:none}
+
+    /* Main */
+    .main{display:flex; flex-direction:column; gap:18px}
+    .card{
+      background: rgba(var(--card)/1); border:1px solid rgba(14,165,233,0.15); border-radius:18px; padding:22px 22px;
+      box-shadow: 0 8px 24px rgba(19,33,68,0.06);
+    }
+    .headline{
+      display:flex; flex-wrap:wrap; align-items:flex-end; gap:14px;
+      padding-bottom:8px; border-bottom:1px dashed rgba(14,165,233,0.25);
+    }
+    h1{font-family: "Playfair Display", serif; font-size:40px; line-height:1.1; margin:0}
+    .tag{padding:6px 10px; border-radius:999px; background:linear-gradient(135deg, rgba(14,165,233,0.18), rgba(99,102,241,0.18)); font-weight:700; font-size:13px}
+
+    h2{font-size:18px; margin:0 0 8px 0; letter-spacing:0.3px}
+    p{margin:6px 0}
+
+    .grid{display:grid; grid-template-columns: repeat(12, 1fr); gap:14px}
+    @media (max-width: 880px){.grid{grid-template-columns:1fr}}
+
+    .pill{display:inline-flex; align-items:center; gap:8px; padding:8px 10px; border-radius:999px; background:rgba(14,165,233,0.1); border:1px solid rgba(14,165,233,0.25); margin:6px 6px 0 0; font-weight:600; font-size:13px}
+
+    /* Experience timeline */
+    .timeline{position:relative; padding-left:22px}
+    .timeline::before{content:""; position:absolute; left:6px; top:0; bottom:0; width:2px; background:linear-gradient(180deg, rgba(14,165,233,0.4), rgba(99,102,241,0.4))}
+    .xp{position:relative; padding-left:10px; margin:16px 0}
+    .xp::before{content:""; position:absolute; left:-10px; top:8px; width:12px; height:12px; border-radius:50%; background:linear-gradient(135deg, rgb(var(--brand)), rgb(var(--brand-2))); box-shadow:0 0 0 4px rgba(14,165,233,0.15)}
+    .xp h3{margin:0; font-size:16px}
+    .meta{color:rgb(var(--muted)); font-size:13px; font-weight:600}
+    ul{margin:8px 0 0 18px}
+
+    /* Print styles */
+    @media print{
+      .wrap{display:block; max-width:100%; margin:0; padding:0}
+      .side{position:static; box-shadow:none; border:1px solid #ddd}
+      .btn, .nav{display:none}
+      body{background:white}
+      a{text-decoration:none; color:black}
+    }
+
+    /* Dark mode */
+    @media (prefers-color-scheme: dark){
+      :root{ --bg: 17 20 28; --ink: 232 237 244; --muted: 162 173 196; --card: 24 29 40; --ring: 50 70 100 }
+      body{background: radial-gradient(800px 400px at 10% 10%, rgb(18 28 48), transparent 40%), linear-gradient(180deg, rgb(12 14 22), rgb(18 22 34));}
+      .card, .side{background: rgba(28,34,48,0.8); border-color: rgba(120,170,255,0.18)}
+      .nav a{background:rgba(20,24,38,0.55)}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Gaurav Singh",
+    "jobTitle": "Associate – Talent Acquisition",
+    "url": "https://your-username.github.io/",
+    "email": "mailto:singhgaurav8898@gmail.com",
+    "telephone": "+91 88605 53986",
+    "address": {"@type":"PostalAddress","addressLocality":"Delhi NCR","addressCountry":"IN"},
+    "sameAs": ["https://linkedin.com/in/singhgaurav8898"]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Sidebar -->
+    <aside class="side">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">GS</div>
+        <div>
+          <h2 style="margin:0">Gaurav Singh</h2>
+          <p class="role">Associate – Talent Acquisition</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#summary">Summary</a>
+        <a href="#strengths">Core Strengths</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education & Credentials</a>
+        <a href="#awards">Awards</a>
+      </nav>
+
+      <div class="contact">
+        <div>📍 Delhi NCR</div>
+        <div>📞 <a href="tel:+918860553986">+91 88605 53986</a></div>
+        <div>✉️ <a href="mailto:singhgaurav8898@gmail.com">singhgaurav8898@gmail.com</a></div>
+        <div>🔗 <a href="https://linkedin.com/in/singhgaurav8898" target="_blank" rel="noreferrer">linkedin.com/in/singhgaurav8898</a></div>
+      </div>
+
+      <div class="buttons">
+        <button class="btn primary" onclick="window.print()">⬇️ Save as PDF</button>
+        <a class="btn" href="#" onclick="toggleMode();return false;">🌓 Theme</a>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <section id="summary" class="card">
+        <div class="headline">
+          <h1>Building high‑performance teams at scale</h1>
+          <span class="tag">Talent Acquisition • Tech, Data, Product</span>
+        </div>
+        <p>
+          Strategic Talent Acquisition specialist with 5+ years orchestrating end‑to‑end hiring across Technology, Data, Product, Ed‑Tech, and Social Impact sectors. Partners with business leaders to translate workforce plans into measurable hiring outcomes – accelerating time‑to‑hire, lifting quality‑of‑hire, and strengthening organizational capability. Known for building future‑fit talent pipelines, institutionalizing recruiting operations, and elevating employer brands to attract scarce skills. Delivered 300+ hires in a single year, sustained sub‑21‑day time‑to‑hire on high‑volume mandates, and reduced cost‑per‑hire by 20% through data‑driven sourcing and process optimization.
+        </p>
+      </section>
+
+      <section id="strengths" class="card">
+        <h2>Core Strengths</h2>
+        <div>
+          <span class="pill">Full‑Cycle Recruitment</span>
+          <span class="pill">Strategic Workforce Planning</span>
+          <span class="pill">Employer Branding</span>
+          <span class="pill">Pipeline Development & Diversity</span>
+          <span class="pill">Advanced Boolean & Social Sourcing</span>
+          <span class="pill">Offer Strategy & Closing</span>
+          <span class="pill">Hiring Analytics & Dashboards</span>
+          <span class="pill">ATS Optimization (LinkedIn, Zoho, Keka, Naukri)</span>
+        </div>
+      </section>
+
+      <section id="experience" class="card">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <div class="xp">
+            <h3>Zupee – Associate, Talent Acquisition</h3>
+            <div class="meta">Gurugram • Jun 2025 – Present</div>
+            <ul>
+              <li>Spearheaded Keka implementation, streamlining recruitment processes and enhancing compliance.</li>
+              <li>Mapped Director/VP talent pipelines; created market maps and outreach strategies.</li>
+              <li>Closed 12 niche roles (Backend Developers, Senior/Lead Data Engineers) under aggressive SLAs.</li>
+              <li>Implemented internship‑to‑FTE conversion tracking for better pipeline visibility.</li>
+              <li>Built priority talent pools for repeat/hard‑to‑fill mandates, reducing time‑to‑offer.</li>
+            </ul>
+          </div>
+
+          <div class="xp">
+            <h3>Haqdarshak Empowerment Solutions – Senior Associate, HR</h3>
+            <div class="meta">Remote/Hybrid • Jun 2024 – May 2025</div>
+            <ul>
+              <li>Designed multi‑channel hiring strategies with NGOs/skilling partners; consistently met monthly targets.</li>
+              <li>Led a 4‑member TA team via Zoho Recruit; improved recruiter productivity and throughput.</li>
+              <li>Engineered campus strategy across 100+ colleges, increasing fresher intake by 40%.</li>
+              <li>Launched job‑alert communities; boosted engagement by 60%.</li>
+              <li>Standardized offer benchmarking and compensation governance to maintain internal parity.</li>
+              <li>Instrumented hiring analytics for source effectiveness and time‑to‑hire; fed insights into quarterly planning.</li>
+            </ul>
+          </div>
+
+          <div class="xp">
+            <h3>Resourcifi Inc. (RNF Technologies) – Talent Acquisition Specialist</h3>
+            <div class="meta">Dec 2021 – May 2023</div>
+            <ul>
+              <li>Closed 150+ roles across Engineering, Product, Sales, and Marketing; median time‑to‑hire &lt; 21 days.</li>
+              <li>Promoted to Senior TA Specialist after 50+ positions in 5 months with a 95% offer‑to‑join ratio.</li>
+              <li>Institutionalized advanced Boolean training; improved qualified pipeline by 40%.</li>
+              <li>Drove employer‑branding initiatives; increased inbound tech applications by ~40%.</li>
+              <li>Built reporting cadences and hiring dashboards enabling capacity planning and weekly leadership updates.</li>
+            </ul>
+          </div>
+
+          <div class="xp">
+            <h3>Evelyn Learning Systems – HR Recruiter</h3>
+            <div class="meta">New Delhi • Aug 2019 – Sep 2021</div>
+            <ul>
+              <li>Owned sourcing, screening, interviews, offers, and onboarding across academic & corporate roles.</li>
+              <li>High first‑90‑day retention through better calibration and candidate experience.</li>
+              <li>Certificate of Excellence for outstanding recruitment performance in Q1 2021.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="card">
+        <h2>Education & Credentials</h2>
+        <ul>
+          <li>Bachelor of Arts (BA), IEC University (2016 – 2019)</li>
+          <li>Effective Talent Management & Development – Northeastern University (2025)</li>
+          <li>Foundations of Project Management – Google/Coursera (2025)</li>
+          <li>HR Tech Workshops – Zoho Recruit, ATS strategy seminars</li>
+        </ul>
+      </section>
+
+      <section id="awards" class="card">
+        <h2>Awards & Achievements</h2>
+        <ul>
+          <li>Certificate of Excellence, Evelyn Learning Systems (Aug 2021)</li>
+          <li>Led 300+ hires in 2023 across tech, sales, and operations</li>
+          <li>Reduced cost‑per‑hire by 20% via innovative sourcing strategies</li>
+          <li>Built job communities with 1,000+ active members</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Optional Appendix: Future‑Ready TA Leader</h2>
+        <ul>
+          <li>Plan‑driven TA: rolling 90‑day hiring roadmap and workforce integration.</li>
+          <li>Talent intelligence: market maps, comp scans, diversity data, competitor org charts.</li>
+          <li>Pipeline productization: evergreen role SLAs, nurture cadences, conversion targets.</li>
+          <li>TA analytics: stage‑wise conversion, time‑in‑stage, forecasted fills, recruiter capacity.</li>
+          <li>Evidence‑based employer brand: narratives & success stories with measurable uplift.</li>
+          <li>Hiring manager enablement: scorecards, calibration, closing workshops, SLAs.</li>
+          <li>Early‑talent & diversity flywheels; retention and promotion monitoring.</li>
+          <li>Cost & quality governance tied to 90/180‑day performance, budget alignment.</li>
+        </ul>
+      </section>
+
+      <footer class="card" style="text-align:center; font-size:13px; color:rgb(var(--muted))">
+        © <span id="y"></span> Gaurav Singh • Built as a creative, printable web resume. Press “Save as PDF”.
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    const y = document.getElementById('y'); y.textContent = new Date().getFullYear();
+    function toggleMode(){
+      if(document.documentElement.style.colorScheme === 'dark'){
+        document.documentElement.style.colorScheme = 'light';
+      } else {
+        document.documentElement.style.colorScheme = 'dark';
+      }
+    }
+  </script>
+</body>
+</html>
